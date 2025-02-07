@@ -4,8 +4,8 @@ The following tests are a simplified version of the [WebAIM checklist](https://w
 
 ## Perceivable
 
-|Success Criteria|How to test|Guidelines|
+|Success Criteria|How to test|Link to WCAG guidelines|
 |---|---|---|
-|1.1.1 - Non text content|* identify images on the page, right click on them and select ‘Inspect’ * check the image tag to see if the alt attribute exists for decorative images * the alt attribute should be alt="" or just alt * for editoral images and images which communicate information check that the descriptions are appropriate for images of complex information * check that the description refers to the availability of a longer description and that this is present on the page|[Non-text content](https://www.w3.org/WAI/WCAG22/Understanding/non-text-content)|
+|1.1.1 - Non text content|Identify images on the page, right click on them and select ‘Inspect’<br><br>Check the image tag to see if the alt attribute exists for decorative images<br><br>The alt attribute should be alt="" or just alt<br><br>For editoral images and images which communicate information check that the descriptions are appropriate for images of complex information<br><br>Check that the description refers to the availability of a longer description and that this is present on the page|[Non-text content](https://www.w3.org/WAI/WCAG22/Understanding/non-text-content)|
 
 
