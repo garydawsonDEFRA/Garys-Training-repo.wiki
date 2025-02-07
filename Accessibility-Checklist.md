@@ -2,6 +2,8 @@ Accessibility is about more than checklists; it's about including everyone who n
 
 The following tests are a simplified version of the [WebAIM checklist](https://webaim.org/standards/wcag/checklist). They map to all of the mandatory [Web Content Accessibility Guidelines (WCAG)](https://www.w3.org/WAI/standards-guidelines/wcag/glance/) version 2.2 at levels A and AA.
 
+[Operable](Operable)
+
 ## Perceivable
 
 |WCAG Success Criteria|Implementation guidance|How to test|Link to WCAG guidelines|
