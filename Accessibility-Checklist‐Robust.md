@@ -1,6 +1,7 @@
 Content must be robust and compatible with current and future tools and technologies.
 
 ### Guideline 4.1 Compatible
+Maximize compatibility with current and future user agents, including assistive technologies.
 
 |WCAG Success Criteria|How to meet|How to test|Link to WCAG guidelines|
 |---|---|---|---|
