@@ -1,4 +1,4 @@
 * [Home page](Home)
 * Quick starts
-     * [Getting started](Getting-started)
-     * [Accessibility Checklist](Accessibility-checklist)
+      * [Accessibility Checklist](Accessibility-checklist)
+      * [Accessibility ‐ Useful links](Accessibility ‐ Useful links)
