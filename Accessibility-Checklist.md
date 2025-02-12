@@ -2,7 +2,7 @@ Accessibility is about more than checklists; it's about including everyone who n
 
 The following tests are a simplified version of the [WebAIM checklist](https://webaim.org/standards/wcag/checklist). They are split across the four principles that provide the foundation for web accessibility: perceivable, operable, understandable, and robust. They map to all of the mandatory [Web Content Accessibility Guidelines (WCAG)](https://www.w3.org/WAI/standards-guidelines/wcag/glance/) version 2.2 at levels A and AA.
 
-**[Perceivable](Perceivable)<br>[Operable](Operable)<br>[Understandable](Understandable)<br>[Robust](Robust)**
+**[Perceivable](Accessibility-Checklist‐Perceivable)<br>[Operable](Accessibility-Checklist‐Operable)<br>[Understandable](Accessibility-Checklist‐Understandable)<br>[Robust](Accessibility Checklist‐Robust)**
 
 See [Accessibility‐Useful links](Accessibility‐Useful-links) for further information on digital accessibility.
 
