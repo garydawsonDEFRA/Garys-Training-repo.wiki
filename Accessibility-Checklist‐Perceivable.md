@@ -4,6 +4,7 @@ Text alternative for non-text content, captions and other alternatives for multi
 
 Note that success criteria 1.3.1 Info and relationships, is split into 5 areas.
 
+### Guideline 1.1 Text Alternatives
 |WCAG Success Criteria|How to meet|How to test|Link to WCAG guidelines|
 |---|---|---|---|
 |1.1.1 - Non-text Content (A)|All images must have an alternative text description that describes its meaning, not what the image is.<br><br>Images that communicate information (for example icons and logos) have short text descriptions.<br><br>Editorial images that support the text around them have short descriptions.<br><br>Images that communicate complex information (for example infographics, charts and diagrams) have longer text descriptions within the same page.<br><br>Decorative images have the null (or empty) alternative description alt="" (no space between the quotations).|Identify images on the page, right click on them and select ‘Inspect’. Check the alt attribute is present and appropriate for the image in question.<br><br>Check the image tag to see if the alt attribute exists for decorative images. The alt attribute should be alt="" or just alt.<br><br>For editoral images and images which communicate information check that the descriptions are appropriate for images of complex information.<br><br>|[Non-text Content (A)](https://www.w3.org/WAI/WCAG22/Understanding/non-text-content)|
