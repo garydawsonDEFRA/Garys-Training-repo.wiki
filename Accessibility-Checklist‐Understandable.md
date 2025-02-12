@@ -2,10 +2,12 @@ Users must be able to understand the content.
 
 Content must be understandable by a broad audience, must appear and operate in predictable ways and users should be helped to correct mistakes.
 ### Guideline 3.1 Readable
+Make text content readable and understandable.
 |WCAG Success Criteria|How to meet|How to test|Link to WCAG guidelines|
 |---|---|---|---|
 |3.1.1 - Language of Page (A)<br><br>3.1.2 - Language of Parts (AA)|Set the main language of the page in the HTML definition using the LANG attribute and the appropriate language code, for example en.<br><br>If the page uses more than one language, set the primary language here and the secondary languages at content level.|View the source code of the page, navigate to the HTML tag at the top of the source code and check that the LANG attribute is set to the correct language code.<br><br>If the page contains any blocks of content in a different language, right-click on that content with the mouse, select ‘Inspect’ and check that a lang attribute with the correct language value is included in the HTML element used to code the block of content|[Language of Page (A)](https://www.w3.org/WAI/WCAG22/Understanding/language-of-page)<br><br>[Language of Parts (AA)](https://www.w3.org/WAI/WCAG22/Understanding/language-of-parts)|
-### Guideline 3.1 Readable
+### Guideline 3.2 Predictable
+Make web pages appear and operate in predictable ways.
 |WCAG Success Criteria|How to meet|How to test|Link to WCAG guidelines|
 |---|---|---|---|
 |3.2.1 - On Focus (A)|Do not use focus events for navigation or form submission.<br><br>Make sure components that respond to focus do not initiate a ‘focus trap’, where it is impossible or unclear how to navigate out of the component using the keyboard.|Ensure dropdown menus don’t trigger navigation as the user tabs between options.<br><br>Check JavaScript doesn’t trigger navigation when a user is merely leaving a form control.<br><br>Check focus isn’t moved by script in unexpected ways when a user moves to a control.|[On Focus (A)](https://www.w3.org/WAI/WCAG22/Understanding/on-focus)|
